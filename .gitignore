@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+publish/node_modules/
+
+# 自测试留痕与私有素材
+.evidence/
+evidence/
+**/evidence/
+.acceptances/
+examples/
+*.png
+*.orig
+
+# 凭据（不得提交）
+.env
+.env.*
+**/api_key
+**/*credentials*
+**/*cookies*
+
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+
+# macOS
+.DS_Store
+Thumbs.db
